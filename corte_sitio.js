@@ -5,14 +5,16 @@
 //   mes    → etiqueta larga del corte
 //   corto  → etiqueta corta (pie, tooltips)
 //   actualizado → fecha en que se publicó la actualización
+//   rnpdno → fecha ISO de la foto del RNPDNO (desaparecidos) que carga el panorama
 // El chip flotante se inyecta en toda página que cargue este
 // archivo, EXCEPTO la portada (ahí vive el sello del hero).
 // morelos/ NO carga este archivo: es track aparte con su corte.
 // ============================================================
 const CORTE_SITIO = {
-  mes: "octubre 2026",
-  corto: "oct-2026",
-  actualizado: "24-nov-2026",
+  mes: "noviembre 2026",
+  corto: "nov-2026",
+  actualizado: "23-dic-2026",
+  rnpdno: "2026-12-23",   // fecha de la foto RNPDNO que usa el panorama (_actualizar_rnpdno_panorama.py)
 };
 
 (function () {
@@ -42,14 +44,16 @@ const CORTE_SITIO = {
       "#chipCorte b{color:#FBBF24;font-weight:700;}" +
       "#chipCorte .pto{width:7px;height:7px;border-radius:50%;background:#FBBF24;flex:none;}" +
       "#chipCorte:hover{color:#F2EDE3;border-color:#FBBF24;}" +
+      "#chipCorte .cor{color:#8a8072;letter-spacing:.12em;}" +
       "@media(max-width:680px){#chipCorte{left:12px;bottom:12px;font-size:10px;padding:7px 11px 6px;}}";
     document.head.appendChild(css);
     var a = document.createElement("a");
     a.id = "chipCorte";
-    a.href = base + "metodologia.html";
+    a.href = base + "revisiones.html";
     a.title = "Actualizado el " + CORTE_SITIO.actualizado +
-      " · mapa municipal: 2,475 de los 2,478 oficiales (3 creados en 2024 aun sin poligono ni poblacion propios) · ver metodologia";
-    a.innerHTML = '<span class="pto"></span>Corte SESNSP · <b>' + CORTE_SITIO.mes + "</b>";
+      " · cada archivo del SESNSP corrige meses ya publicados: aqui queda asentado que corrigio la fuente oficial" +
+      " · mapa municipal: 2,475 de los 2,478 oficiales (3 creados en 2024 aun sin poligono ni poblacion propios)";
+    a.innerHTML = '<span class="pto"></span>Corte SESNSP · <b>' + CORTE_SITIO.mes + '</b><span class="cor">· correcciones</span>';
     document.body.appendChild(a);
   }
 

@@ -120,7 +120,7 @@
   }
 
   // ================= C · dónde está el volumen (columnas ordenadas) =================
-  const FON = { su: '#E67E39', sf: '#B42222', ba: '#4BA3A3', bf: '#00808A', es: '#3a3f48' };
+  const FON = { su: '#F7667C', sf: '#BF0F2B', ba: '#8296FF', bf: '#0018FF', es: '#DDE2EE' };
   function C() {
     const box = $('#C'), W = box.clientWidth, movil = W < 640;
     const CAB = 24, MINB = 34, MINCOL = 118;
@@ -149,7 +149,7 @@
       const chico = w < 110 || h < 52, lab = w > 40 && h > 24;
       if (r.resto) return `<div class="r agrup ${chico ? 'ch' : ''}" data-resto="${r.resto.join(',')}" tabindex="0" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${lab ? `<b>+${r.resto.length} delitos más</b>${h > 50 ? `<small>${f0.format(r.v)}</small>` : ''}` : ''}</div>`;
       const e = r.e, bg = e.c === 'nc' ? '' : e.c === 'su' ? (e.fuerte ? FON.sf : FON.su) : e.c === 'ba' ? (e.fuerte ? FON.bf : FON.ba) : FON.es;
-      const claro = (e.c === 'su' || e.c === 'ba') && !e.fuerte;
+      const claro = ((e.c === 'su' || e.c === 'ba') && !e.fuerte) || e.c === 'es';
       return `<div class="r ${e.c === 'nc' ? 'nc' : ''} ${claro ? 'claro' : ''} ${chico ? 'ch' : ''}" data-i="${r.i}" tabindex="0" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${bg ? 'background:' + bg : ''}">${lab ? `<b>${V.del[r.i]}</b>${h > 50 ? `<small>${f0.format(r.v)}</small>` : ''}` : ''}</div>`;
     };
     let html = '', H;
@@ -250,22 +250,22 @@
     const iMax = A.indexOf(Math.max(...A));
     A.forEach((v, k) => {
       const x = k * gw + (gw - bw) / 2;
-      svg.appendChild(el('rect', { x, y: y(v), width: bw, height: Math.max(0, H - B - y(v)), fill: k === n - 1 ? '#E4DCCE' : k === iMax && v > 0 ? '#E67E39' : '#4a4f58' }));
+      svg.appendChild(el('rect', { x, y: y(v), width: bw, height: Math.max(0, H - B - y(v)), fill: k === n - 1 ? '#C7D1FF' : k === iMax && v > 0 ? '#001850' : '#4F6AF0' }));
       if (k % 2 === 0 || k === n - 1) svg.appendChild(el('text', { x: x + bw / 2, y: H - 8, 'text-anchor': 'middle' }, String(V.anios[k]).slice(2)));
       if ((k === n - 1 || k === iMax) && v > 0) svg.appendChild(el('text', { x: x + bw / 2, y: y(v) - 6, 'text-anchor': 'middle', class: 'v' }, fmtV(v)));
     });
     if (e) {
-      svg.appendChild(el('polyline', { points: e.a.map((v, k) => `${k * gw + gw / 2},${y(v)}`).join(' '), fill: 'none', stroke: '#F2EDE3', 'stroke-width': 1.8, 'stroke-dasharray': '4 3' }));
-      e.a.forEach((v, k) => svg.appendChild(el('circle', { cx: k * gw + gw / 2, cy: y(v), r: 2.4, fill: '#F2EDE3' })));
+      svg.appendChild(el('polyline', { points: e.a.map((v, k) => `${k * gw + gw / 2},${y(v)}`).join(' '), fill: 'none', stroke: '#E8546C', 'stroke-width': 1.8, 'stroke-dasharray': '4 3' }));
+      e.a.forEach((v, k) => svg.appendChild(el('circle', { cx: k * gw + gw / 2, cy: y(v), r: 2.4, fill: '#E8546C' })));
     }
     const x0 = anchoA + 34, pw = 44;
-    svg.appendChild(el('line', { x1: anchoA + 16, x2: anchoA + 16, y1: T, y2: H - B, stroke: '#2D3139' }));
-    [[s.p25, e && e.p25, '25', '#8A8072'], [s.p26, e && e.p26, '26', '#FBBF24']].forEach(([v, ve, t, c], k) => {
+    svg.appendChild(el('line', { x1: anchoA + 16, x2: anchoA + 16, y1: T, y2: H - B, stroke: '#CDD4E4' }));
+    [[s.p25, e && e.p25, '25', '#AEB7CC'], [s.p26, e && e.p26, '26', '#4F6AF0']].forEach(([v, ve, t, c], k) => {
       const x = x0 + k * (pw + 12);
       svg.appendChild(el('rect', { x, y: y(v), width: pw, height: Math.max(0, H - B - y(v)), fill: c }));
       svg.appendChild(el('text', { x: x + pw / 2, y: y(v) - 6, 'text-anchor': 'middle', class: 'v' }, fmtV(v)));
       svg.appendChild(el('text', { x: x + pw / 2, y: H - 8, 'text-anchor': 'middle' }, `${MES3} ${t}`));
-      if (e && ve != null) svg.appendChild(el('line', { x1: x - 4, x2: x + pw + 4, y1: y(ve), y2: y(ve), stroke: '#F2EDE3', 'stroke-width': 2, 'stroke-dasharray': '4 3' }));
+      if (e && ve != null) svg.appendChild(el('line', { x1: x - 4, x2: x + pw + 4, y1: y(ve), y2: y(ve), stroke: '#E8546C', 'stroke-width': 2, 'stroke-dasharray': '4 3' }));
     });
     $('#g-anual-t').textContent = medida === 'n' ? 'Diez años · carpetas por año' : 'Diez años · tasa por 100 mil habitantes';
     $('#ley-anual').innerHTML = e ? `<span><i class="lE"></i>${R.n}, misma medida</span>` : '';
@@ -278,11 +278,11 @@
     const x = k => L + (W - L - R) * (n === 1 ? .5 : k / (n - 1)), y = v => H - B - (H - B - T) * v / mx;
     [0, .5, 1].forEach(f => {
       const v = mx * f;
-      svg.appendChild(el('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: '#2D3139' }));
+      svg.appendChild(el('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: '#CDD4E4' }));
       svg.appendChild(el('text', { x: L - 6, y: y(v) + 3, 'text-anchor': 'end' }, fmtV(v)));
     });
     V.meses.forEach((m, k) => svg.appendChild(el('text', { x: x(k), y: H - 8, 'text-anchor': 'middle' }, m)));
-    [[s.m25, '#8A8072', 1.6], [s.m26, '#FBBF24', 2.4]].forEach(([arr, c, w]) => {
+    [[s.m25, '#AEB7CC', 1.6], [s.m26, '#4F6AF0', 2.4]].forEach(([arr, c, w]) => {
       svg.appendChild(el('polyline', { points: arr.map((v, k) => `${x(k)},${y(v)}`).join(' '), fill: 'none', stroke: c, 'stroke-width': w, 'stroke-linejoin': 'round' }));
       arr.forEach((v, k) => svg.appendChild(el('circle', { cx: x(k), cy: y(v), r: w + .6, fill: c })));
     });

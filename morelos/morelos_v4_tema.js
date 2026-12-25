@@ -58,10 +58,10 @@
     const mx = Math.max(1e-9, ...mor, ...mex), n = mor.length, gw = (W - L) / n, bw = gw * .6;
     const y = v => H - B - (H - B - T) * v / mx;
     const el = (t, a, x) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (x != null) e.textContent = x; svg.appendChild(e); };
-    mor.forEach((v, k) => { const x = L + k * gw + (gw - bw) / 2; el('rect', { x, y: y(v), width: bw, height: Math.max(0, H - B - y(v)), fill: k === n - 1 ? '#FBBF24' : '#4a4f58' });
+    mor.forEach((v, k) => { const x = L + k * gw + (gw - bw) / 2; el('rect', { x, y: y(v), width: bw, height: Math.max(0, H - B - y(v)), fill: k === n - 1 ? '#001850' : '#4F6AF0' });
       el('text', { x: x + bw / 2, y: H - 9, 'text-anchor': 'middle' }, V.anios[k]); el('text', { x: x + bw / 2, y: y(v) - 6, 'text-anchor': 'middle', class: 'v' }, f1.format(v)); });
-    el('polyline', { points: mex.map((v, k) => `${L + k * gw + gw / 2},${y(v)}`).join(' '), fill: 'none', stroke: '#F2EDE3', 'stroke-width': 2, 'stroke-dasharray': '5 4' });
-    mex.forEach((v, k) => el('circle', { cx: L + k * gw + gw / 2, cy: y(v), r: 3, fill: '#F2EDE3' }));
+    el('polyline', { points: mex.map((v, k) => `${L + k * gw + gw / 2},${y(v)}`).join(' '), fill: 'none', stroke: '#E8546C', 'stroke-width': 2, 'stroke-dasharray': '5 4' });
+    mex.forEach((v, k) => el('circle', { cx: L + k * gw + gw / 2, cy: y(v), r: 3, fill: '#E8546C' }));
     svg.setAttribute('aria-label', 'Tasa anual 2015 a 2025, Morelos contra México');
   })();
 

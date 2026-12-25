@@ -85,16 +85,16 @@
     const A = Object.keys(E.serie).map(Number), x0 = pad, x1 = W - (grande ? 80 : pad), y0 = grande ? 16 : 10, y1 = H - (grande ? 34 : 22), lo = 0 + 50, hi = 100;
     const x = a => x0 + (a - A[0]) / (A.at(-1) - A[0]) * (x1 - x0), y = v => y1 - (Math.max(v, lo) - lo) / (hi - lo) * (y1 - y0);
     const pm = A.map(a => [x(a), y(E.serie[a])]), pn = A.filter(a => N.serie[a] != null).map(a => [x(a), y(N.serie[a])]);
-    let g = `<defs><linearGradient id="gw${W}" x1="0" x2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#D64A3A"/></linearGradient>
-      <linearGradient id="ga${W}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="rgba(251,191,36,.22)"/><stop offset="1" stop-color="rgba(251,191,36,0)"/></linearGradient></defs>`;
-    (grande ? [50, 60, 70, 80, 90, 100] : [80, 100]).forEach(v => g += `<line x1="${x0}" x2="${x1}" y1="${y(v)}" y2="${y(v)}" stroke="#2D3139" stroke-dasharray="${v === 80 ? "0" : "3 5"}"/>` + (grande ? `<text x="${x0 - 10}" y="${y(v) + 4}" text-anchor="end">${v}%</text>` : v === 100 ? `<text x="${x1}" y="${y(v) - 3}" text-anchor="end">100%</text>` : ""));
+    let g = `<defs><linearGradient id="gw${W}" x1="0" x2="1"><stop offset="0" stop-color="#4F6AF0"/><stop offset="1" stop-color="#0018FF"/></linearGradient>
+      <linearGradient id="ga${W}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="rgba(79,106,240,.22)"/><stop offset="1" stop-color="rgba(79,106,240,0)"/></linearGradient></defs>`;
+    (grande ? [50, 60, 70, 80, 90, 100] : [80, 100]).forEach(v => g += `<line x1="${x0}" x2="${x1}" y1="${y(v)}" y2="${y(v)}" stroke="#DDE2EE" stroke-dasharray="${v === 80 ? "0" : "3 5"}"/>` + (grande ? `<text x="${x0 - 10}" y="${y(v) + 4}" text-anchor="end">${v}%</text>` : v === 100 ? `<text x="${x1}" y="${y(v) - 3}" text-anchor="end">100%</text>` : ""));
     if (grande) { A.forEach(a => { if ((a - A[0]) % 3 === 1 || a === A.at(-1)) g += `<text x="${x(a)}" y="${H - 8}" text-anchor="middle">${a}</text>`; });
       g += `<path d="M${pm.map(p => p.join(",")).join(" L")} L${pm.at(-1)[0]},${y1} L${pm[0][0]},${y1} Z" fill="url(#ga${W})"/>`; }
     else g += `<text x="${x0}" y="${H - 4}">${A[0]}</text><text x="${x1}" y="${H - 4}" text-anchor="end">${A.at(-1)}</text>`;
-    if (!NAC) g += `<path d="M${pn.map(p => p.join(",")).join(" L")}" fill="none" stroke="#8A8072" stroke-width="${grande ? 2.5 : 2}"/>`;
+    if (!NAC) g += `<path d="M${pn.map(p => p.join(",")).join(" L")}" fill="none" stroke="#AEB7CC" stroke-width="${grande ? 2.5 : 2}"/>`;
     g += `<path d="M${pm.map(p => p.join(",")).join(" L")}" fill="none" stroke="url(#gw${W})" stroke-width="${grande ? 4 : 3.5}" stroke-linecap="round" stroke-linejoin="round"/>`;
-    g += `<circle cx="${pm.at(-1)[0]}" cy="${pm.at(-1)[1]}" r="${grande ? 6 : 4.5}" fill="#D64A3A"/>`;
-    if (grande) g += `<text x="${x1 + 12}" y="${pm.at(-1)[1] + 4}" fill="#FBBF24" style="font-weight:700">${NAC ? "País" : E.corto.length > 10 ? "Estado" : E.corto}</text>` + (NAC ? "" : `<text x="${x1 + 12}" y="${pn.at(-1)[1] + 4}">País</text>`);
+    g += `<circle cx="${pm.at(-1)[0]}" cy="${pm.at(-1)[1]}" r="${grande ? 6 : 4.5}" fill="#0018FF"/>`;
+    if (grande) g += `<text x="${x1 + 12}" y="${pm.at(-1)[1] + 4}" fill="#001850" style="font-weight:700">${NAC ? "País" : E.corto.length > 10 ? "Estado" : E.corto}</text>` + (NAC ? "" : `<text x="${x1 + 12}" y="${pn.at(-1)[1] + 4}">País</text>`);
     el.innerHTML = g;
   };
   serie($("mini-serie"), 300, 130, 6, false);
@@ -110,7 +110,7 @@
   $("p1-resp").innerHTML = NAC ? `<div class="grande grad">${f1(E.miedo)}%</div><p>de los adultos del país contestó <b>inseguro</b>. El estado con más miedo es ${lider.corto}, con ${f1(lider.miedo)}%.</p><p class="tu"></p>`
     : `<div class="grande grad">${f1(E.miedo)}%</div><p>de los adultos de ${E.corto} contestó <b>inseguro</b>. ${L.miedo === 1 ? "Ningún estado tiene más miedo." : L.miedo === 2 ? `Solo ${lider.corto} está peor.` : `Es el lugar ${L.miedo} de 32.`}</p><p class="tu"></p>`;
   $("ceb-nota").textContent = `Pero ni en casa desaparece. % que se siente inseguro en cada lugar.`;
-  const CEB = [["en el estado", E.miedo, "#FBBF24", "map"], ["en su municipio", E.municipio, "#E67E39", "building-2"], ["en su colonia", E.colonia, "#D64A3A", "signpost"], ["en su casa", E.casa, "#8a2a20", "house"]];
+  const CEB = [["en el estado", E.miedo, "#8296FF", "map"], ["en su municipio", E.municipio, "#5C75FF", "building-2"], ["en su colonia", E.colonia, "#3352FF", "signpost"], ["en su casa", E.casa, "#0010A3", "house"]];
   const ceb = $("cebolla");
   ceb.innerHTML = CEB.map(([t, v, c, i], k) => `<div class="capa ${k === 3 ? "ult" : ""}" style="width:${100 - k * 24}%;height:${100 - k * 24}%;background:${c};transition-delay:${k * .18}s"><div class="rot"><div class="fila">${ic(i)}<b>${f1(v)}%</b></div><span>${t}</span></div></div>`).join("");
   new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { ceb.classList.add("ver"); o.disconnect(); } }), {threshold: .3}).observe(ceb);
@@ -192,9 +192,9 @@
     const G = ENVIPE_MAPA;
     ESTADOS.forEach(e => e.cambio = (e.inc / e.inc_ant - 1) * 100); N.cambio = cambioN;
     const IND = {
-      miedo: {t: "Miedo", ico: "shield-alert", fmt: v => f1(v) + "%", c: ["#2a211a", "#FBBF24", "#D64A3A"], alto: "del que más miedo tiene al que menos", pie: `% que considera inseguro vivir en su estado · ENVIPE ${ED}, cuadro ${D.cuadros.miedo}`},
-      cifra: {t: "Cifra oculta", ico: "eye-off", fmt: v => f1(v) + "%", c: ["#2a211a", "#E67E39", "#D64A3A"], alto: "del que más delitos deja sin contar al que menos", pie: `% de delitos de ${AD} sin denuncia o sin carpeta · ENVIPE ${ED}, cuadro ${D.cuadros.cifra}`},
-      prev: {t: "Víctimas", ico: "users-round", fmt: v => f0(v), c: ["#2a211a", "#FBBF24", "#D64A3A"], alto: "del que más víctimas tiene al que menos", pie: `víctimas por cada 100 mil habitantes en ${AD} · ENVIPE ${ED}, cuadro ${D.cuadros.prev}`},
+      miedo: {t: "Miedo", ico: "shield-alert", fmt: v => f1(v) + "%", c: ["#FFE1E5", "#F7667C", "#990C23"], alto: "del que más miedo tiene al que menos", pie: `% que considera inseguro vivir en su estado · ENVIPE ${ED}, cuadro ${D.cuadros.miedo}`},
+      cifra: {t: "Cifra oculta", ico: "eye-off", fmt: v => f1(v) + "%", c: ["#FFE1E5", "#F7667C", "#990C23"], alto: "del que más delitos deja sin contar al que menos", pie: `% de delitos de ${AD} sin denuncia o sin carpeta · ENVIPE ${ED}, cuadro ${D.cuadros.cifra}`},
+      prev: {t: "Víctimas", ico: "users-round", fmt: v => f0(v), c: ["#FFE1E5", "#F7667C", "#990C23"], alto: "del que más víctimas tiene al que menos", pie: `víctimas por cada 100 mil habitantes en ${AD} · ENVIPE ${ED}, cuadro ${D.cuadros.prev}`},
       cambio: {t: "Cambio en delitos", ico: "trending-down", fmt: v => (v > 0 ? "+" : "−") + f1(Math.abs(v)) + "%", div: true, alto: "del que más subió al que más bajó", pie: `delitos por cada 100 mil, ${AD} contra ${AD - 1} · ENVIPE ${ED} y ${ED - 1}, cuadro ${D.cuadros.inc}`},
     };
     const cont = $("mapa");
@@ -205,7 +205,7 @@
     let actual = "miedo", sel = base;
     const color = (k, v, lo, hi) => {
       const I = IND[k];
-      if (I.div) { const m = Math.max(Math.abs(lo), Math.abs(hi)); return v >= 0 ? mezcla("#2a211a", "#D64A3A", Math.min(1, v / m)) : mezcla("#2a211a", "#4BA3A3", Math.min(1, -v / m)); }
+      if (I.div) { const m = Math.max(Math.abs(lo), Math.abs(hi)); return v >= 0 ? mezcla("#E3E6EE", "#BF0F2B", Math.min(1, v / m)) : mezcla("#E3E6EE", "#0018FF", Math.min(1, -v / m)); }
       const t = (v - lo) / (hi - lo); return t < .5 ? mezcla(I.c[0], I.c[1], t * 2) : mezcla(I.c[1], I.c[2], (t - .5) * 2);
     };
     function lado(i) {
@@ -223,7 +223,7 @@
       actual = k; const I = IND[k], vals = ESTADOS.map(e => e[k]), lo = Math.min(...vals), hi = Math.max(...vals);
       paths.forEach((p, i) => p.style.fill = color(k, ESTADOS[i][k], lo, hi));
       $("esc-min").textContent = I.fmt(lo); $("esc-max").textContent = I.fmt(hi);
-      $("esc-g").style.background = I.div ? "linear-gradient(90deg,#4BA3A3,#2a211a,#D64A3A)" : `linear-gradient(90deg,${I.c.join(",")})`;
+      $("esc-g").style.background = I.div ? "linear-gradient(90deg,#0018FF,#E3E6EE,#BF0F2B)" : `linear-gradient(90deg,${I.c.join(",")})`;
       $("m-fuente").textContent = "Fuente: INEGI, " + I.pie;
       document.querySelectorAll("#selector span").forEach(x => x.classList.toggle("on", x.dataset.k === k));
       lado(sel);

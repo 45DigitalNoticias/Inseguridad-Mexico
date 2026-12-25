@@ -1,0 +1,239 @@
+corte_anterior,corte_nuevo,meses_comparados,nivel,clave,lugar,delito,archivo_anterior,archivo_nuevo,correccion
+abr,may,enero a abril de 2026,nacional,00,Nacional,Todos los delitos,652342,652306,-36
+abr,may,enero a abril de 2026,nacional,00,Nacional,Homicidio doloso,5376,5380,4
+abr,may,enero a abril de 2026,nacional,00,Nacional,Feminicidio,201,207,6
+abr,may,enero a abril de 2026,nacional,00,Nacional,Extorsión,3444,3498,54
+abr,may,enero a abril de 2026,nacional,00,Nacional,Secuestro,142,145,3
+abr,may,enero a abril de 2026,nacional,00,Nacional,Narcomenudeo,34285,34275,-10
+abr,may,enero a abril de 2026,nacional,00,Nacional,Violencia familiar,87827,87824,-3
+abr,may,enero a abril de 2026,estatal,08,Chihuahua,Todos los delitos,23357,23361,4
+abr,may,enero a abril de 2026,estatal,08,Chihuahua,Homicidio doloso,432,436,4
+abr,may,enero a abril de 2026,estatal,09,Ciudad de México,Todos los delitos,67146,67165,19
+abr,may,enero a abril de 2026,estatal,09,Ciudad de México,Feminicidio,14,16,2
+abr,may,enero a abril de 2026,estatal,09,Ciudad de México,Extorsión,553,604,51
+abr,may,enero a abril de 2026,estatal,09,Ciudad de México,Violencia familiar,9431,9436,5
+abr,may,enero a abril de 2026,estatal,13,Hidalgo,Todos los delitos,17777,17774,-3
+abr,may,enero a abril de 2026,estatal,13,Hidalgo,Extorsión,29,31,2
+abr,may,enero a abril de 2026,estatal,14,Jalisco,Todos los delitos,36867,36865,-2
+abr,may,enero a abril de 2026,estatal,14,Jalisco,Homicidio doloso,249,250,1
+abr,may,enero a abril de 2026,estatal,14,Jalisco,Feminicidio,7,9,2
+abr,may,enero a abril de 2026,estatal,14,Jalisco,Secuestro,1,4,3
+abr,may,enero a abril de 2026,estatal,22,Querétaro,Todos los delitos,19112,19052,-60
+abr,may,enero a abril de 2026,estatal,22,Querétaro,Feminicidio,2,3,1
+abr,may,enero a abril de 2026,estatal,22,Querétaro,Narcomenudeo,845,835,-10
+abr,may,enero a abril de 2026,estatal,22,Querétaro,Violencia familiar,1564,1553,-11
+abr,may,enero a abril de 2026,estatal,32,Zacatecas,Todos los delitos,7581,7587,6
+abr,may,enero a abril de 2026,estatal,32,Zacatecas,Homicidio doloso,20,19,-1
+abr,may,enero a abril de 2026,estatal,32,Zacatecas,Feminicidio,2,3,1
+abr,may,enero a abril de 2026,estatal,32,Zacatecas,Extorsión,125,126,1
+abr,may,enero a abril de 2026,estatal,32,Zacatecas,Violencia familiar,1143,1146,3
+may,jun,enero a mayo de 2026,nacional,00,Nacional,Todos los delitos,826759,826673,-86
+may,jun,enero a mayo de 2026,nacional,00,Nacional,Homicidio doloso,6630,6638,8
+may,jun,enero a mayo de 2026,nacional,00,Nacional,Feminicidio,255,257,2
+may,jun,enero a mayo de 2026,nacional,00,Nacional,Extorsión,4460,4481,21
+may,jun,enero a mayo de 2026,nacional,00,Nacional,Secuestro,170,171,1
+may,jun,enero a mayo de 2026,nacional,00,Nacional,Narcomenudeo,43201,43200,-1
+may,jun,enero a mayo de 2026,nacional,00,Nacional,Violencia familiar,113294,113285,-9
+may,jun,enero a mayo de 2026,estatal,05,Coahuila de Zaragoza,Todos los delitos,29645,29576,-69
+may,jun,enero a mayo de 2026,estatal,05,Coahuila de Zaragoza,Extorsión,33,32,-1
+may,jun,enero a mayo de 2026,estatal,05,Coahuila de Zaragoza,Violencia familiar,6072,6069,-3
+may,jun,enero a mayo de 2026,estatal,08,Chihuahua,Todos los delitos,29680,29682,2
+may,jun,enero a mayo de 2026,estatal,08,Chihuahua,Homicidio doloso,521,523,2
+may,jun,enero a mayo de 2026,estatal,08,Chihuahua,Feminicidio,13,12,-1
+may,jun,enero a mayo de 2026,estatal,08,Chihuahua,Secuestro,38,39,1
+may,jun,enero a mayo de 2026,estatal,09,Ciudad de México,Todos los delitos,85211,85210,-1
+may,jun,enero a mayo de 2026,estatal,09,Ciudad de México,Homicidio doloso,307,311,4
+may,jun,enero a mayo de 2026,estatal,09,Ciudad de México,Extorsión,727,749,22
+may,jun,enero a mayo de 2026,estatal,09,Ciudad de México,Violencia familiar,11845,11844,-1
+may,jun,enero a mayo de 2026,estatal,10,Durango,Todos los delitos,7658,7657,-1
+may,jun,enero a mayo de 2026,estatal,14,Jalisco,Homicidio doloso,323,325,2
+may,jun,enero a mayo de 2026,estatal,14,Jalisco,Narcomenudeo,1203,1202,-1
+may,jun,enero a mayo de 2026,estatal,22,Querétaro,Todos los delitos,24043,24017,-26
+may,jun,enero a mayo de 2026,estatal,22,Querétaro,Narcomenudeo,1046,1045,-1
+may,jun,enero a mayo de 2026,estatal,22,Querétaro,Violencia familiar,2040,2034,-6
+may,jun,enero a mayo de 2026,estatal,26,Sonora,Todos los delitos,12967,12968,1
+may,jun,enero a mayo de 2026,estatal,26,Sonora,Feminicidio,12,14,2
+may,jun,enero a mayo de 2026,estatal,32,Zacatecas,Todos los delitos,9668,9676,8
+may,jun,enero a mayo de 2026,estatal,32,Zacatecas,Feminicidio,4,5,1
+may,jun,enero a mayo de 2026,estatal,32,Zacatecas,Narcomenudeo,254,255,1
+may,jun,enero a mayo de 2026,estatal,32,Zacatecas,Violencia familiar,1515,1516,1
+jun,jul,enero a junio de 2026,nacional,00,Nacional,Todos los delitos,999903,999864,-39
+jun,jul,enero a junio de 2026,nacional,00,Nacional,Homicidio doloso,7842,7845,3
+jun,jul,enero a junio de 2026,nacional,00,Nacional,Feminicidio,300,303,3
+jun,jul,enero a junio de 2026,nacional,00,Nacional,Extorsión,5331,5375,44
+jun,jul,enero a junio de 2026,nacional,00,Nacional,Secuestro,200,201,1
+jun,jul,enero a junio de 2026,nacional,00,Nacional,Narcomenudeo,51929,51928,-1
+jun,jul,enero a junio de 2026,nacional,00,Nacional,Violencia familiar,138316,138308,-8
+jun,jul,enero a junio de 2026,estatal,08,Chihuahua,Todos los delitos,36273,36263,-10
+jun,jul,enero a junio de 2026,estatal,08,Chihuahua,Homicidio doloso,615,616,1
+jun,jul,enero a junio de 2026,estatal,09,Ciudad de México,Todos los delitos,103324,103325,1
+jun,jul,enero a junio de 2026,estatal,09,Ciudad de México,Homicidio doloso,365,364,-1
+jun,jul,enero a junio de 2026,estatal,09,Ciudad de México,Feminicidio,19,22,3
+jun,jul,enero a junio de 2026,estatal,09,Ciudad de México,Extorsión,865,909,44
+jun,jul,enero a junio de 2026,estatal,14,Jalisco,Homicidio doloso,375,378,3
+jun,jul,enero a junio de 2026,estatal,14,Jalisco,Extorsión,135,137,2
+jun,jul,enero a junio de 2026,estatal,14,Jalisco,Secuestro,8,9,1
+jun,jul,enero a junio de 2026,estatal,14,Jalisco,Violencia familiar,6442,6443,1
+jun,jul,enero a junio de 2026,estatal,22,Querétaro,Todos los delitos,28886,28853,-33
+jun,jul,enero a junio de 2026,estatal,22,Querétaro,Extorsión,225,224,-1
+jun,jul,enero a junio de 2026,estatal,22,Querétaro,Narcomenudeo,1278,1277,-1
+jun,jul,enero a junio de 2026,estatal,22,Querétaro,Violencia familiar,2459,2449,-10
+jun,jul,enero a junio de 2026,estatal,32,Zacatecas,Todos los delitos,11713,11716,3
+jun,jul,enero a junio de 2026,estatal,32,Zacatecas,Extorsión,195,194,-1
+jun,jul,enero a junio de 2026,estatal,32,Zacatecas,Violencia familiar,1818,1819,1
+jul,ago,enero a julio de 2026,nacional,00,Nacional,Todos los delitos,1173444,1173415,-29
+jul,ago,enero a julio de 2026,nacional,00,Nacional,Homicidio doloso,8994,9002,8
+jul,ago,enero a julio de 2026,nacional,00,Nacional,Feminicidio,363,367,4
+jul,ago,enero a julio de 2026,nacional,00,Nacional,Extorsión,6336,6343,7
+jul,ago,enero a julio de 2026,nacional,00,Nacional,Secuestro,225,227,2
+jul,ago,enero a julio de 2026,nacional,00,Nacional,Narcomenudeo,61625,61621,-4
+jul,ago,enero a julio de 2026,nacional,00,Nacional,Violencia familiar,163285,163292,7
+jul,ago,enero a julio de 2026,estatal,05,Coahuila de Zaragoza,Homicidio doloso,42,43,1
+jul,ago,enero a julio de 2026,estatal,05,Coahuila de Zaragoza,Feminicidio,7,6,-1
+jul,ago,enero a julio de 2026,estatal,08,Chihuahua,Todos los delitos,42734,42738,4
+jul,ago,enero a julio de 2026,estatal,08,Chihuahua,Homicidio doloso,720,724,4
+jul,ago,enero a julio de 2026,estatal,08,Chihuahua,Feminicidio,18,20,2
+jul,ago,enero a julio de 2026,estatal,09,Ciudad de México,Todos los delitos,122232,122228,-4
+jul,ago,enero a julio de 2026,estatal,09,Ciudad de México,Homicidio doloso,425,423,-2
+jul,ago,enero a julio de 2026,estatal,09,Ciudad de México,Extorsión,1022,1052,30
+jul,ago,enero a julio de 2026,estatal,14,Jalisco,Homicidio doloso,442,444,2
+jul,ago,enero a julio de 2026,estatal,14,Jalisco,Secuestro,9,10,1
+jul,ago,enero a julio de 2026,estatal,16,Michoacán de Ocampo,Homicidio doloso,390,388,-2
+jul,ago,enero a julio de 2026,estatal,16,Michoacán de Ocampo,Feminicidio,10,12,2
+jul,ago,enero a julio de 2026,estatal,16,Michoacán de Ocampo,Extorsión,243,218,-25
+jul,ago,enero a julio de 2026,estatal,16,Michoacán de Ocampo,Violencia familiar,1210,1216,6
+jul,ago,enero a julio de 2026,estatal,22,Querétaro,Todos los delitos,33725,33686,-39
+jul,ago,enero a julio de 2026,estatal,22,Querétaro,Extorsión,265,266,1
+jul,ago,enero a julio de 2026,estatal,22,Querétaro,Narcomenudeo,1545,1543,-2
+jul,ago,enero a julio de 2026,estatal,22,Querétaro,Violencia familiar,2880,2875,-5
+jul,ago,enero a julio de 2026,estatal,25,Sinaloa,Todos los delitos,22620,22628,8
+jul,ago,enero a julio de 2026,estatal,25,Sinaloa,Homicidio doloso,638,646,8
+jul,ago,enero a julio de 2026,estatal,26,Sonora,Homicidio doloso,383,382,-1
+jul,ago,enero a julio de 2026,estatal,26,Sonora,Feminicidio,15,16,1
+jul,ago,enero a julio de 2026,estatal,27,Tabasco,Todos los delitos,27428,27426,-2
+jul,ago,enero a julio de 2026,estatal,27,Tabasco,Homicidio doloso,343,341,-2
+jul,ago,enero a julio de 2026,estatal,28,Tamaulipas,Secuestro,6,7,1
+jul,ago,enero a julio de 2026,estatal,28,Tamaulipas,Narcomenudeo,292,291,-1
+jul,ago,enero a julio de 2026,estatal,28,Tamaulipas,Violencia familiar,4417,4423,6
+jul,ago,enero a julio de 2026,estatal,32,Zacatecas,Todos los delitos,13695,13699,4
+jul,ago,enero a julio de 2026,estatal,32,Zacatecas,Extorsión,225,226,1
+jul,ago,enero a julio de 2026,estatal,32,Zacatecas,Narcomenudeo,362,361,-1
+ago,sep,enero a agosto de 2026,nacional,00,Nacional,Todos los delitos,1341772,1341846,74
+ago,sep,enero a agosto de 2026,nacional,00,Nacional,Homicidio doloso,10115,10121,6
+ago,sep,enero a agosto de 2026,nacional,00,Nacional,Feminicidio,421,426,5
+ago,sep,enero a agosto de 2026,nacional,00,Nacional,Extorsión,7188,7214,26
+ago,sep,enero a agosto de 2026,nacional,00,Nacional,Secuestro,262,266,4
+ago,sep,enero a agosto de 2026,nacional,00,Nacional,Narcomenudeo,71006,71007,1
+ago,sep,enero a agosto de 2026,nacional,00,Nacional,Violencia familiar,187675,187701,26
+ago,sep,enero a agosto de 2026,estatal,05,Coahuila de Zaragoza,Todos los delitos,48469,48473,4
+ago,sep,enero a agosto de 2026,estatal,08,Chihuahua,Todos los delitos,49268,49272,4
+ago,sep,enero a agosto de 2026,estatal,08,Chihuahua,Homicidio doloso,804,807,3
+ago,sep,enero a agosto de 2026,estatal,08,Chihuahua,Feminicidio,24,25,1
+ago,sep,enero a agosto de 2026,estatal,09,Ciudad de México,Todos los delitos,140265,140337,72
+ago,sep,enero a agosto de 2026,estatal,09,Ciudad de México,Homicidio doloso,466,470,4
+ago,sep,enero a agosto de 2026,estatal,09,Ciudad de México,Feminicidio,24,26,2
+ago,sep,enero a agosto de 2026,estatal,09,Ciudad de México,Extorsión,1139,1163,24
+ago,sep,enero a agosto de 2026,estatal,09,Ciudad de México,Narcomenudeo,3840,3842,2
+ago,sep,enero a agosto de 2026,estatal,09,Ciudad de México,Violencia familiar,18198,18221,23
+ago,sep,enero a agosto de 2026,estatal,14,Jalisco,Todos los delitos,76393,76390,-3
+ago,sep,enero a agosto de 2026,estatal,14,Jalisco,Feminicidio,17,19,2
+ago,sep,enero a agosto de 2026,estatal,14,Jalisco,Extorsión,167,169,2
+ago,sep,enero a agosto de 2026,estatal,14,Jalisco,Secuestro,12,14,2
+ago,sep,enero a agosto de 2026,estatal,22,Querétaro,Todos los delitos,38397,38364,-33
+ago,sep,enero a agosto de 2026,estatal,22,Querétaro,Narcomenudeo,1835,1832,-3
+ago,sep,enero a agosto de 2026,estatal,22,Querétaro,Violencia familiar,3306,3298,-8
+ago,sep,enero a agosto de 2026,estatal,23,Quintana Roo,Todos los delitos,39336,39344,8
+ago,sep,enero a agosto de 2026,estatal,23,Quintana Roo,Narcomenudeo,2124,2126,2
+ago,sep,enero a agosto de 2026,estatal,27,Tabasco,Todos los delitos,31612,31653,41
+ago,sep,enero a agosto de 2026,estatal,27,Tabasco,Violencia familiar,4931,4939,8
+ago,sep,enero a agosto de 2026,estatal,28,Tamaulipas,Secuestro,8,10,2
+ago,sep,enero a agosto de 2026,estatal,28,Tamaulipas,Violencia familiar,5106,5108,2
+ago,sep,enero a agosto de 2026,estatal,30,Veracruz de Ignacio de la Llave,Todos los delitos,56544,56522,-22
+ago,sep,enero a agosto de 2026,estatal,30,Veracruz de Ignacio de la Llave,Homicidio doloso,492,491,-1
+ago,sep,enero a agosto de 2026,estatal,32,Zacatecas,Todos los delitos,15651,15654,3
+ago,sep,enero a agosto de 2026,estatal,32,Zacatecas,Violencia familiar,2467,2468,1
+sep,oct,enero a septiembre de 2026,nacional,00,Nacional,Todos los delitos,1513320,1513312,-8
+sep,oct,enero a septiembre de 2026,nacional,00,Nacional,Homicidio doloso,11210,11214,4
+sep,oct,enero a septiembre de 2026,nacional,00,Nacional,Feminicidio,494,502,8
+sep,oct,enero a septiembre de 2026,nacional,00,Nacional,Extorsión,8080,8143,63
+sep,oct,enero a septiembre de 2026,nacional,00,Nacional,Secuestro,298,299,1
+sep,oct,enero a septiembre de 2026,nacional,00,Nacional,Narcomenudeo,79878,79881,3
+sep,oct,enero a septiembre de 2026,nacional,00,Nacional,Violencia familiar,212231,212225,-6
+sep,oct,enero a septiembre de 2026,estatal,04,Campeche,Todos los delitos,3194,3195,1
+sep,oct,enero a septiembre de 2026,estatal,08,Chihuahua,Todos los delitos,55262,55265,3
+sep,oct,enero a septiembre de 2026,estatal,08,Chihuahua,Homicidio doloso,878,883,5
+sep,oct,enero a septiembre de 2026,estatal,08,Chihuahua,Feminicidio,28,26,-2
+sep,oct,enero a septiembre de 2026,estatal,08,Chihuahua,Narcomenudeo,3911,3910,-1
+sep,oct,enero a septiembre de 2026,estatal,08,Chihuahua,Violencia familiar,10721,10724,3
+sep,oct,enero a septiembre de 2026,estatal,09,Ciudad de México,Todos los delitos,158735,158727,-8
+sep,oct,enero a septiembre de 2026,estatal,09,Ciudad de México,Homicidio doloso,511,508,-3
+sep,oct,enero a septiembre de 2026,estatal,09,Ciudad de México,Feminicidio,27,32,5
+sep,oct,enero a septiembre de 2026,estatal,09,Ciudad de México,Extorsión,1237,1286,49
+sep,oct,enero a septiembre de 2026,estatal,09,Ciudad de México,Violencia familiar,20396,20394,-2
+sep,oct,enero a septiembre de 2026,estatal,11,Guanajuato,Todos los delitos,119657,119676,19
+sep,oct,enero a septiembre de 2026,estatal,11,Guanajuato,Extorsión,899,915,16
+sep,oct,enero a septiembre de 2026,estatal,11,Guanajuato,Narcomenudeo,8735,8736,1
+sep,oct,enero a septiembre de 2026,estatal,12,Guerrero,Homicidio doloso,592,594,2
+sep,oct,enero a septiembre de 2026,estatal,14,Jalisco,Todos los delitos,85820,85813,-7
+sep,oct,enero a septiembre de 2026,estatal,14,Jalisco,Homicidio doloso,565,564,-1
+sep,oct,enero a septiembre de 2026,estatal,14,Jalisco,Feminicidio,22,23,1
+sep,oct,enero a septiembre de 2026,estatal,14,Jalisco,Secuestro,15,16,1
+sep,oct,enero a septiembre de 2026,estatal,20,Oaxaca,Violencia familiar,2772,2774,2
+sep,oct,enero a septiembre de 2026,estatal,22,Querétaro,Todos los delitos,43199,43161,-38
+sep,oct,enero a septiembre de 2026,estatal,22,Querétaro,Homicidio doloso,88,89,1
+sep,oct,enero a septiembre de 2026,estatal,22,Querétaro,Violencia familiar,3732,3720,-12
+sep,oct,enero a septiembre de 2026,estatal,23,Quintana Roo,Todos los delitos,44605,44627,22
+sep,oct,enero a septiembre de 2026,estatal,23,Quintana Roo,Narcomenudeo,2389,2392,3
+sep,oct,enero a septiembre de 2026,estatal,23,Quintana Roo,Violencia familiar,5629,5631,2
+sep,oct,enero a septiembre de 2026,estatal,25,Sinaloa,Feminicidio,90,92,2
+sep,oct,enero a septiembre de 2026,estatal,25,Sinaloa,Violencia familiar,5569,5568,-1
+sep,oct,enero a septiembre de 2026,estatal,28,Tamaulipas,Homicidio doloso,129,131,2
+sep,oct,enero a septiembre de 2026,estatal,29,Tlaxcala,Homicidio doloso,77,75,-2
+sep,oct,enero a septiembre de 2026,estatal,29,Tlaxcala,Feminicidio,2,4,2
+sep,oct,enero a septiembre de 2026,estatal,32,Zacatecas,Extorsión,303,301,-2
+sep,oct,enero a septiembre de 2026,estatal,32,Zacatecas,Violencia familiar,2777,2779,2
+oct,nov,enero a octubre de 2026,nacional,00,Nacional,Todos los delitos,1684963,1684880,-83
+oct,nov,enero a octubre de 2026,nacional,00,Nacional,Homicidio doloso,12389,12388,-1
+oct,nov,enero a octubre de 2026,nacional,00,Nacional,Feminicidio,591,598,7
+oct,nov,enero a octubre de 2026,nacional,00,Nacional,Extorsión,9080,9121,41
+oct,nov,enero a octubre de 2026,nacional,00,Nacional,Secuestro,316,316,0
+oct,nov,enero a octubre de 2026,nacional,00,Nacional,Narcomenudeo,89280,89270,-10
+oct,nov,enero a octubre de 2026,nacional,00,Nacional,Violencia familiar,235474,235471,-3
+oct,nov,enero a octubre de 2026,estatal,05,Coahuila de Zaragoza,Todos los delitos,61440,61404,-36
+oct,nov,enero a octubre de 2026,estatal,05,Coahuila de Zaragoza,Homicidio doloso,62,60,-2
+oct,nov,enero a octubre de 2026,estatal,05,Coahuila de Zaragoza,Feminicidio,13,14,1
+oct,nov,enero a octubre de 2026,estatal,05,Coahuila de Zaragoza,Narcomenudeo,3210,3205,-5
+oct,nov,enero a octubre de 2026,estatal,07,Chiapas,Extorsión,28,29,1
+oct,nov,enero a octubre de 2026,estatal,08,Chihuahua,Todos los delitos,61079,61082,3
+oct,nov,enero a octubre de 2026,estatal,08,Chihuahua,Homicidio doloso,958,956,-2
+oct,nov,enero a octubre de 2026,estatal,08,Chihuahua,Feminicidio,30,33,3
+oct,nov,enero a octubre de 2026,estatal,09,Ciudad de México,Todos los delitos,177788,177736,-52
+oct,nov,enero a octubre de 2026,estatal,09,Ciudad de México,Homicidio doloso,552,554,2
+oct,nov,enero a octubre de 2026,estatal,09,Ciudad de México,Extorsión,1395,1420,25
+oct,nov,enero a octubre de 2026,estatal,09,Ciudad de México,Violencia familiar,22411,22415,4
+oct,nov,enero a octubre de 2026,estatal,11,Guanajuato,Todos los delitos,133311,133321,10
+oct,nov,enero a octubre de 2026,estatal,11,Guanajuato,Extorsión,1007,1020,13
+oct,nov,enero a octubre de 2026,estatal,12,Guerrero,Todos los delitos,22081,22083,2
+oct,nov,enero a octubre de 2026,estatal,14,Jalisco,Todos los delitos,95706,95705,-1
+oct,nov,enero a octubre de 2026,estatal,14,Jalisco,Homicidio doloso,620,619,-1
+oct,nov,enero a octubre de 2026,estatal,14,Jalisco,Feminicidio,23,26,3
+oct,nov,enero a octubre de 2026,estatal,22,Querétaro,Todos los delitos,47905,47884,-21
+oct,nov,enero a octubre de 2026,estatal,22,Querétaro,Homicidio doloso,98,100,2
+oct,nov,enero a octubre de 2026,estatal,22,Querétaro,Narcomenudeo,2410,2407,-3
+oct,nov,enero a octubre de 2026,estatal,22,Querétaro,Violencia familiar,4116,4111,-5
+oct,nov,enero a octubre de 2026,estatal,30,Veracruz de Ignacio de la Llave,Todos los delitos,71016,71019,3
+oct,nov,enero a octubre de 2026,estatal,32,Zacatecas,Todos los delitos,19714,19723,9
+oct,nov,enero a octubre de 2026,estatal,32,Zacatecas,Extorsión,326,328,2
+oct,nov,enero a octubre de 2026,estatal,32,Zacatecas,Narcomenudeo,538,536,-2
+oct,nov,enero a octubre de 2026,estatal,32,Zacatecas,Violencia familiar,3039,3037,-2
+historico abr2026,historico may2026,año 2024,estatal,08,Chihuahua,Secuestro,51,50,-1
+historico abr2026,historico may2026,año 2025,estatal,04,Campeche,Todos los delitos,5580,5581,1
+historico abr2026,historico may2026,año 2025,estatal,08,Chihuahua,Todos los delitos,73861,73862,1
+historico abr2026,historico may2026,año 2025,estatal,08,Chihuahua,Homicidio doloso,1490,1491,1
+historico abr2026,historico may2026,año 2025,estatal,14,Jalisco,Todos los delitos,114419,114417,-2
+historico abr2026,historico may2026,año 2025,estatal,14,Jalisco,Homicidio doloso,953,952,-1
+historico abr2026,historico may2026,año 2025,estatal,14,Jalisco,Feminicidio,38,39,1
+historico abr2026,historico may2026,año 2025,estatal,14,Jalisco,Extorsión,438,439,1
+historico abr2026,historico may2026,año 2025,estatal,14,Jalisco,Secuestro,16,17,1
+historico abr2026,historico may2026,año 2025,estatal,27,Tabasco,Todos los delitos,45654,45655,1
+historico abr2026,historico may2026,año 2025,estatal,27,Tabasco,Homicidio doloso,556,760,204

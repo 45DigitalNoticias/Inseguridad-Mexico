@@ -16,7 +16,7 @@ window.MapaMorelos = function (op) {
       V.del.map((_, i) => i).slice(1).filter(i => V.fam[i] === f).map(i => `<option value="${i}" ${i === mi ? 'selected' : ''}>${V.largo[i]}</option>`).join('') + '</optgroup>').join('');
     md.onchange = () => { mi = +md.value; pinta(); };
   }
-  const SEQ = ['#E2DD9A', '#E67E39', '#D64A3A', '#B42222'];
+  const SEQ = ['#FFC2CA', '#F7667C', '#E41434', '#990C23'];
   const mez = (a, b, k) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)); const x = p(a), y = p(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * k).toString(16).padStart(2, '0')).join(''); };
   const escala = (st, t) => { t = Math.max(0, Math.min(1, t)); const n = st.length - 1, j = Math.min(n - 1, Math.floor(t * n)); return mez(st[j], st[j + 1], t * n - j); };
   const valor = m => { const s = m.d[mi]; if (mm === 't') return tasa(a25(m, mi), pop(m)); if (mm === 'n') return s ? s.p26 : 0; return s && s.p25 >= 10 ? (s.p26 - s.p25) / s.p25 * 100 : null; };
@@ -27,12 +27,12 @@ window.MapaMorelos = function (op) {
     const lim = Math.max(1, ...ok.map(Math.abs).filter(x => x < 400));
     const nc = mm === 'c' && (V.cmp[mi] === 'afectado' || V.cmp[mi] === 'espejo');
     const todosCero = mm !== 'c' && !ok.some(v => v > 0);
-    const col = v => v == null || nc || todosCero ? '#2a2724' : mm === 'c'
-      ? (v < 0 ? escala(['#3a3f48', '#4BA3A3', '#00808A'], -v / lim) : escala(['#3a3f48', '#E67E39', '#B42222'], v / lim))
-      : (v === 0 ? '#2a2724' : escala(SEQ, ok.filter(x => x <= v).length / ok.length));
+    const col = v => v == null || nc || todosCero ? '#EEF1F7' : mm === 'c'
+      ? (v < 0 ? escala(['#DDE2EE', '#8296FF', '#0018FF'], -v / lim) : escala(['#DDE2EE', '#F7667C', '#BF0F2B'], v / lim))
+      : (v === 0 ? '#EEF1F7' : escala(SEQ, ok.filter(x => x <= v).length / ok.length));
     svg.innerHTML = munis.map((m, j) => `<a href="${url(m)}" aria-label="${m.n}"><path d="${m.p}" data-id="${m.id}" style="fill:${col(vals[j])}"/></a>`).join('');
     $('#m-ley').innerHTML = nc ? 'Este delito no se compara con 2025 por el cambio de metodología.'
-      : mm === 'c' ? '<span>baja</span><i style="background:linear-gradient(90deg,#00808A,#4BA3A3,#3a3f48,#E67E39,#B42222)"></i><span>sube</span><span class="gris">gris: menos de 10 casos</span>'
+      : mm === 'c' ? '<span>baja</span><i style="background:linear-gradient(90deg,#0018FF,#8296FF,#DDE2EE,#F7667C,#BF0F2B)"></i><span>sube</span><span class="gris">gris: menos de 10 casos</span>'
       : `<span>menor</span><i style="background:linear-gradient(90deg,${SEQ.join(',')})"></i><span>mayor</span><span class="gris">gris: sin casos</span>`;
     const orden = munis.map((m, j) => ({ m, v: vals[j] })).sort((a, b) => (b.v ?? -1e9) - (a.v ?? -1e9));
     const mx = Math.max(1, ...orden.map(o => Math.abs(o.v || 0)).filter(x => x < 400));
